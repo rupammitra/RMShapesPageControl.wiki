@@ -7,3 +7,5 @@
 5. Other pages color (Color) - Color for deselected pages.
 6. Indicator length (Float) - Length of the indicators.
 7. Indicator space (Float) - Spacing between the indicators.
+
+![](https://github.com/rupammitra/RMSquarePageControl/blob/master/Inspectables/Screen%20Shot%202016-08-21%20at%2000.22.14.png)
